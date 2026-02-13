@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/0/c9e2ceab6f594261812b7ce3b332921a/artifacts
+end_time: 1770952961007
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: c9e2ceab6f594261812b7ce3b332921a
+run_name: hilarious-grouse-869
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1770952955166
+status: 4
+tags: []
+user_id: Administrator
